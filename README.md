@@ -7,14 +7,8 @@
 **w3nch** · Frontend or full-stack engineer
 
 ## Currently learning
-
-> Analyzing logs… one byte at a time.
-
-**Learning next**
-
-- Python
-- Java
-- HTML
+- Go
+- AWS Cloud
 
 📍 Based in **India** · 🏢 Working at **Vxon** · 🌐 [Website](https://w3nch.github.io/) · 👥 **26** followers · **96** following
 
