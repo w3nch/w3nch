@@ -10,8 +10,7 @@
 - Go
 - AWS Cloud
 
-📍 Based in **India** · 🏢 Working at **Vxon** · 🌐 [Website](https://w3nch.github.io/) · 👥 **26** followers · **96** following
-
+📍 Based in **India, New Delhi** ·  🌐 [Website](https://w3nch.github.io/) 
 ## Tools I’m practicing
 
 <p align="center">
@@ -71,13 +70,4 @@ All the cheat sheets that i have created for tools to methodologies and more . o
 <p align="center">
   <img src="https://www.gitskins.com/api/section/heatmap?username=w3nch&theme=zen" alt="w3nch contribution activity" />
 </p>
-
-## Say hello
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/social?username=w3nch&theme=zen&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F133785769%3Fu%3Db5ab371e446b9a394c54cce0f6fe4e4b68c54edc%26v%3D4" alt="w3nch social visual" />
-</p>
-
-<a href="https://github.com/w3nch">GitHub</a> · <a href="https://w3nch.github.io/">Website</a> · <a href="https://x.com/wr4nch">X</a>
-
 <p align="center"><sub>w3nch · <a href="https://www.gitskins.com/readme-generator?template=community-student-remix-xzws">Student Remix</a> template by <a href="https://www.gitskins.com/creators/Frost-Asnyc">@Frost-Asnyc</a>, a remix of <a href="https://www.gitskins.com/readme-generator?template=student">Student</a> by GitSkins · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=w3nch">GitSkins</a></sub></p>
